@@ -18,7 +18,7 @@
     "@keylens/core": "workspace:*",
     "@keylens/db": "workspace:*",
     "@keylens/rotation": "workspace:*",
-    "drizzle-orm": "^0.40.0",
+    "drizzle-orm": "^0.45.2",
     "node-cron": "^3.0.3",
     "tsx": "^4.19.0"
   },

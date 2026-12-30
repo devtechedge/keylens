@@ -16,7 +16,7 @@
     "@keylens/rotation": "workspace:*",
     "@keylens/alerts": "workspace:*",
     "@keylens/billing": "workspace:*",
-    "drizzle-orm": "^0.40.0",
+    "drizzle-orm": "^0.45.2",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest"

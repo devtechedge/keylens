@@ -14,7 +14,7 @@
     "@keylens/connectors": "workspace:*",
     "@keylens/core": "workspace:*",
     "@keylens/db": "workspace:*",
-    "drizzle-orm": "^0.40.0"
+    "drizzle-orm": "^0.45.2"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
